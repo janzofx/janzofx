@@ -1,237 +1,53 @@
-<h1 align="center">Jakub Janžo</h1>
+# Jakub Janžo
 
-<h3 align="center">
-AI Engineer & Trader building agent workflows, quant research systems, and trading automation.
-</h3>
+**AI Solution Architect & AI Security Engineer** · Slovakia
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-AI%20Automation-blue" />
-  <img src="https://img.shields.io/badge/Trading-Quant%20Systems-green" />
-  <img src="https://img.shields.io/badge/Open%20To-Remote%20%7C%20Freelance-orange" />
-</p>
+I design, build and secure AI systems for organisations in regulated sectors, from agents and RAG to the tenant architecture and controls around them. I also build AI market intelligence for a stock fund, autonomous research agents and local AI tooling.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/jakub-jan%C5%BEo-431199296/">
-    <img src="https://img.shields.io/badge/LinkedIn-Jakub%20Jan%C5%BEo-blue?logo=linkedin" />
-  </a>
-  <a href="mailto:janzo.fx@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-red?logo=gmail" />
-  </a>
-  <a href="https://github.com/janzofx">
-    <img src="https://img.shields.io/badge/GitHub-janzofx-black?logo=github" />
-  </a>
-</p>
+## What I do
 
----
+- **AI architecture:** agents, RAG, and tenant and workspace design
+- **AI security:** hardening, access control, secure data processing and agent evaluation
+- **Admin automation:** configuration and audit tooling for enterprise AI platforms
+- **AI for investment research:** long-running agents, financial analysis and quantitative modelling
+- **Local AI:** private chat, coding and document workflows on local models
 
-## About Me
+**Platforms:** Azure, Microsoft Foundry, Copilot Studio, Microsoft 365, Google Workspace and Gemini, ChatGPT Enterprise, NVIDIA DGX Spark
 
-I am an **AI Engineer, automation builder, and trader** focused on building practical systems for research, execution, monitoring, and decision support.
+## AI market intelligence for a stock fund
 
-My work sits at the intersection of:
+My main ongoing project, built with a small team: a platform that connects what people follow, search for and buy online with listed companies, to show which stocks deserve attention, when and why.
 
-- AI agents and automation
-- Quantitative trading research
-- Developer tooling
-- Trading analytics
-- Workflow orchestration
-- Local-first productivity tools
+- **Connected data:** brings together social media, search, e-commerce and other online data, and links it to brands, listed companies, share prices and earnings.
+- **Signal research:** tests which unusual changes, alone or in combination, came before strong earnings or share-price moves, and turns them into candidate entry and exit rules.
+- **Agentic analysis:** code calculates and ranks the changes. AI agents then work in parallel to interpret the evidence, research the news and pick the companies worth a closer look.
+- **Brand detection in social video:** AI agents identify the brands appearing in videos, match them to listed companies and track their share of attention over time.
+- **Machine learning and validation:** gradient boosting and large-scale rule searches with a Rust core, checked against synthetic data with planted signals and placebo runs to separate real effects from luck.
 
-I build systems that turn messy manual workflows into structured, automated pipelines.
+I lead the signal research, agentic analysis and brand detection, and contribute to the data collection and dashboard. The output supports human decisions and does not place trades.
 
-I am currently open to **remote AI engineering roles, freelance automation projects, and trading/quant tooling work**.
+## Independent quant research
 
----
+- **Autonomous research agents:** long-running agents that find academic papers, read them in full, challenge the evidence and turn it into testable trading theses, including new ideas of their own. They save their progress, so work can stop and resume at any point. So far they have covered 280+ papers and produced around 500 theses.
+- **Backtesting engines:** a Rust engine for order-book simulation, and a Python engine for daily strategies and portfolios.
 
-## Tech Stack
+## Selected work
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,typescript,java,react,nodejs,vscode,github,git,linux,docker,sqlite" />
-</p>
+Most of my work is private, so these are general descriptions.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-Research%20%26%20Automation-blue?logo=python" />
-  <img src="https://img.shields.io/badge/TypeScript-Developer%20Tools-blue?logo=typescript" />
-  <img src="https://img.shields.io/badge/Java-Desktop%20Apps-red?logo=openjdk" />
-  <img src="https://img.shields.io/badge/MQL5-Trading%20Automation-darkblue" />
-  <img src="https://img.shields.io/badge/Pine%20Script-TradingView-black" />
-  <img src="https://img.shields.io/badge/NinjaScript-NinjaTrader-orange" />
-</p>
+- **AI workspace audit toolkit:** a terminal app that reviews enterprise and education AI workspaces across identity, roles, governance, automations and logs. It is read-only towards the audited system and keeps evidence local.
+- **Repeatable AI environment setup:** scripts that configure non-production AI workspaces from a written design, so the setup is documented and testable.
+- **Agent evaluation framework:** runs adaptive multi-turn conversations against a fixed agent version, has a separate judge model assess them, and writes a diagnostic report. A person approves every proposed change.
+- **Local AI workspace:** private chat, coding and document work on a laptop. A tuned setup processed a 250,000-token context on a 24 GB MacBook, with model memory peaking at 14 GB.
+- **Software factory:** turns written plans into pull requests using a sandboxed coding agent and automated quality gates.
 
----
+## Public projects
 
-## What I Build
+- [Trading Journal](https://github.com/janzofx/Trading_Journal): cross-platform Java desktop app with MT5 import and performance analytics
+- [OpenCode & Claude Code Monitor](https://github.com/janzofx/vscode-extension-opencode-claude-code-monitor): VS Code dashboard for monitoring AI coding sessions
 
-```mermaid
-flowchart LR
-    A[Market / Web / Repo Data] --> B[AI Research Agents]
-    B --> C[Strategy Design]
-    C --> D[Backtesting & Analytics]
-    D --> E[Optimization]
-    E --> F[Execution / Monitoring]
-    F --> G[Reports & Decision Support]
-```
-
-I focus on systems that combine **AI, automation, and trading logic** into tools that are actually useful.
-
-Examples:
-
-- AI agent workflows
-- Trading research pipelines
-- Strategy development tools
-- MT5 / trading platform utilities
-- VS Code extensions
-- Local monitoring dashboards
-- Trading journals and analytics tools
-- Automation scripts for repetitive technical work
-
----
-
-## Featured Projects
-
-<p align="center">
-  <a href="https://github.com/janzofx/vscode-extension-opencode-claude-code-monitor">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=janzofx&repo=vscode-extension-opencode-claude-code-monitor&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/janzofx/Trading_Journal">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=janzofx&repo=Trading_Journal&theme=tokyonight&hide_border=true" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/janzofx/Stocks-Portfolio-Analysis-Using-NVIDIA-Build">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=janzofx&repo=Stocks-Portfolio-Analysis-Using-NVIDIA-Build&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/janzofx/opencode-notify-plugin">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=janzofx&repo=opencode-notify-plugin&theme=tokyonight&hide_border=true" />
-  </a>
-</p>
-
----
-
-## Current Focus
-
-I am building an **AI Hedge Fund-style research and automation workflow**.
-
-The goal is to automate more of the trading research process:
-
-1. Collect research from papers, videos, GitHub, market data, and web sources  
-2. Generate strategy ideas and variants  
-3. Build and test trading systems  
-4. Run optimization and robustness checks  
-5. Produce structured reports and reusable code  
-6. Improve the workflow with AI agents and automation tools  
-
-This is not just a trading project. It is a full AI automation system for research, strategy development, and decision support.
-
----
-
-## Core Skills
-
-### AI & Automation
-
-- AI agents
-- LLM workflows
-- Workflow orchestration
-- Prompt engineering
-- Research automation
-- API integrations
-- Local-first tools
-- Developer productivity systems
-
-### Trading & Quant Systems
-
-- Algorithmic trading
-- Strategy research
-- Backtesting workflows
-- Trading analytics
-- MT5 / MQL5 tooling
-- Pine Script
-- NinjaScript
-- Futures, FX, stocks, and crypto markets
-
-### Software Engineering
-
-- Python
-- TypeScript
-- Java
-- React
-- Node.js
-- VS Code extensions
-- Data pipelines
-- Desktop applications
-- Automation tooling
-
----
-
-## GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=janzofx&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=janzofx&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=janzofx&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## Recent Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=janzofx&theme=tokyo-night&hide_border=true" />
-</p>
-
----
-
-## Why Work With Me
-
-I do not build generic AI demos.
-
-I build practical tools that solve real workflow problems:
-
-- reduce manual research time
-- automate repetitive technical work
-- improve trading analysis
-- connect tools that normally do not talk to each other
-- turn ideas into working internal software
-
-My background is self-directed, practical, and execution-focused. I care about building systems that work, not just talking about technology.
-
----
-
-## Open To
-
-- Remote AI engineering roles
-- Freelance AI automation work
-- Trading and quant tooling projects
-- Developer tooling projects
-- Research automation systems
-- Collaborations around AI agents, trading infrastructure, or workflow automation
-
----
+**Built with:** Python, Rust, TypeScript, Java
 
 ## Contact
 
-<p>
-  <a href="https://www.linkedin.com/in/jakub-jan%C5%BEo-431199296/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin" />
-  </a>
-  <a href="mailto:janzo.fx@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Send%20Message-red?logo=gmail" />
-  </a>
-  <a href="https://github.com/janzofx">
-    <img src="https://img.shields.io/badge/GitHub-janzofx-black?logo=github" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <strong>AI automation. Quant systems. Trading tools. Developer workflows.</strong>
-</p>
+[LinkedIn](https://www.linkedin.com/in/jakub-jan%C5%BEo-431199296/) · [Email](mailto:janzo.fx@gmail.com)
