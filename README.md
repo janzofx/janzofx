@@ -12,7 +12,7 @@ I design, build and secure AI systems for organisations in regulated sectors, fr
 - **AI for investment research:** long-running agents, financial analysis and quantitative modelling
 - **Local AI:** private chat, coding and document workflows on local models
 
-**Platforms:** Azure, Microsoft Foundry, Copilot Studio, Microsoft 365, Google Workspace and Gemini, ChatGPT Enterprise, NVIDIA DGX Spark
+**Platforms:** Azure, Microsoft Foundry, Copilot Studio, Microsoft 365, Google Workspace and Gemini, ChatGPT Enterprise
 
 ## AI market intelligence for a stock fund
 
